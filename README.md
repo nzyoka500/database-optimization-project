@@ -1,8 +1,14 @@
-# 🚀 Database Optimization with PostgreSQL & Node.js
+# Database Optimization & REST API Project
 
-![Swagger UI](docs/images/UI.png)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Backend](https://img.shields.io/badge/Backend-Node.js-green.svg)]()
+[![Framework](https://img.shields.io/badge/Framework-Express.js-black.svg)]()
+[![Database](https://img.shields.io/badge/Database-PostgreSQL-blue.svg)]()
+[![Docs](https://img.shields.io/badge/API_Docs-Swagger-brightgreen.svg)]()
+[![Status](https://img.shields.io/badge/Status-Completed-success.svg)]()
 
-## 📘 Project Overview
+
+## Project Overview
 
 **Title**: Optimizing Database Performance with PostgreSQL and Node.js  
 **Objective**: Improve the efficiency of a database system using advanced PostgreSQL features and a Node.js backend API. 
@@ -10,7 +16,7 @@
 
 
 
-## 🧠 Background
+## Background
 
 Database developer tasked with optimizing the performance of a PostgreSQL database built around a real-world dataset. The backend API is developed using Node.js, Express.js, and documented with Swagger. The system implements:
 
@@ -21,12 +27,12 @@ Database developer tasked with optimizing the performance of a PostgreSQL databa
 - Performance analysis and tuning
 
 
-## 📊 Dataset
+## Dataset
 
 Selected the **Bank Marketing**  dataset from the [UCI ML Repository](https://archive.ics.uci.edu/dataset/222/bank+marketing), which contains information about marketing campaigns of a Portuguese banking institution.
 
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 .
@@ -53,18 +59,17 @@ Selected the **Bank Marketing**  dataset from the [UCI ML Repository](https://ar
 
 ```
 
----
 
-## ✅ Features
+## Features
 
-### 1. 📐 Schema Design & Data Population
+### 1. Schema Design & Data Population
 
 - Normalized schema
 - Indexing for fast queries
 - Seeded 10,000+ records using SQL scripts
 - Sample JSON column to store flexible customer data
 
-### 2. 🔧 Backend API (Node.js + Express)
+### 2. Backend API (Node.js + Express)
 
 - RESTful API with endpoints:
   - `GET /api/customers` - Get all customers
@@ -74,21 +79,21 @@ Selected the **Bank Marketing**  dataset from the [UCI ML Repository](https://ar
   - `DELETE /api/customers/:id` - Delete customer
 - Connection pooling with PostgreSQL
 
-### 3. 📑 API Documentation
+### 3. API Documentation
 
 - Swagger integration
 - All endpoints documented and testable via Swagger UI
 
 ![Swagger UI](docs/images/UI.png)
 
-### 4. 🚀 Query Optimization
+### 4. Query Optimization
 
 - **Stored Procedures**: For aggregating sales, filtering by campaign success, etc.
 - **Triggers**: Auto-update inventory on order, audit changes
 - **Performance Testing**: Used `EXPLAIN ANALYZE` to compare before/after optimization
 
 
-## 📦 Installation & Usage
+## Installation & Usage
 
 ### Prerequisites
 
@@ -144,7 +149,7 @@ http://localhost:8080/api-docs
 ```
 
 
-## 📈 Performance Report
+## Performance Report
 
 | Query Type         | Before Optimization | After Optimization |
 |--------------------|---------------------|--------------------|
@@ -153,7 +158,7 @@ http://localhost:8080/api-docs
 | Avg Response Time  | 800ms               | 300ms              |
 
 
-## 🎯 Deliverables
+## Deliverables
 
 - ✅ Optimized PostgreSQL schema
 - ✅ Node.js CRUD API
@@ -162,7 +167,7 @@ http://localhost:8080/api-docs
 - ✅ Performance analysis report
 
 
-## 📚 References
+## References
 
 - [UCI Bank Marketing Dataset](https://archive.ics.uci.edu/ml/datasets/bank+marketing)
 - [PostgreSQL Documentation](https://www.postgresql.org/docs/)
